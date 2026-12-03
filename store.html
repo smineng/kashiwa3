@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>かしわ 店舗（パターンC）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Noto+Sans+JP:wght@400;700&family=Oswald:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="store-page">
+
+<header class="hd">
+  <a href="#top" class="logo">かしわ<small data-s="en"></small></a>
+  <nav class="gnav">
+    <a href="#course"><small>COURSE</small>ご宴会</a>
+    <a href="#menu"><small>MENU</small>お品書き</a>
+    <a href="#space"><small>SPACE</small>店内</a>
+    <a href="#access"><small>ACCESS</small>店舗情報</a>
+    <a href="#sister"><small>STORES</small>系列店</a>
+  </nav>
+  <div class="hd-cta">
+    <a data-tel class="btn btn-line" href="#">TEL <span data-s="tel"></span></a>
+    <a data-reserve class="btn btn-amber" href="#" target="_blank" rel="noopener">ネット予約はこちら</a>
+    <button class="nav-toggle" aria-label="メニュー"><span></span></button>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-copy">
+    <p class="eyebrow"><span data-s="en"></span> — <span data-s="catchSub"></span></p>
+    <h1><span>とり天。</span><span>おでん。</span><span>日本酒。</span></h1>
+    <p><span data-s="area"></span>でのランチ・飲み会に。名物「とり天」と「おでん」を、全国各地の日本酒とともに。</p>
+    <div class="btns"><a data-reserve href="#" class="btn btn-amber" target="_blank" rel="noopener">ネット予約（24時間）→</a><a href="#menu" class="btn btn-line">メニューを見る</a></div>
+  </div>
+  <div class="hero-photo">
+    <div class="ph"><span>写真｜店舗メインビジュアル（スライダー想定）</span></div>
+    <span class="tag" data-s="name"></span>
+  </div>
+  <div class="marquee" aria-hidden="true"><div>TORITEN ✦ ODEN ✦ SAKE ✦ LUNCH ✦ PARTY COURSE ✦ TORITEN ✦ ODEN ✦ SAKE ✦ LUNCH ✦ PARTY COURSE ✦&nbsp;</div></div>
+</section>
+
+<div class="rsv-banner-band"><div class="wrap"><div class="rsv-banner-slot"></div></div></div>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-hd"><div><p class="en">TOPICS</p><h2>お知らせ</h2></div></div>
+    <div class="topics" id="topics"></div>
+  </div>
+</section>
+
+<section class="sec alt">
+  <div class="wrap">
+    <div class="sec-hd"><div><p class="en">COMMITMENT</p><h2>こだわり</h2></div><p class="desc"><span data-s="area"></span>で味わう、かしわの三つの柱。</p></div>
+    <div id="kodawari"></div>
+  </div>
+</section>
+
+<section class="sec" id="course">
+  <div class="wrap">
+    <div class="sec-hd"><div><p class="en">COURSE</p><h2>ご宴会コース</h2></div><p class="desc">歓送迎会・忘年会など、各種ご宴会に。</p></div>
+    <div class="courses" id="courses"></div>
+  </div>
+</section>
+
+<section class="sec sec-menu alt" id="menu">
+  <div class="wrap">
+    <div class="sec-hd"><div><p class="en">MENU</p><h2>お品書き</h2></div></div>
+    <div class="menu-lead reveal">
+      <div class="ph"><span>写真｜お料理</span></div>
+      <div class="ph"><span>写真｜お飲み物</span></div>
+      <div class="ph"><span>写真｜ランチ</span></div>
+    </div>
+    <div id="store-menu"></div>
+  </div>
+</section>
+
+<section class="sec" id="space">
+  <div class="wrap">
+    <div class="sec-hd"><div><p class="en">SPACE</p><h2>店内</h2></div></div>
+    <div class="space reveal">
+      <div class="ph"><span>写真｜店内全景</span></div>
+      <div class="ph ph-11"><span>写真｜カウンター</span></div>
+      <div class="ph ph-11"><span>写真｜テーブル席</span></div>
+      <div class="ph ph-11"><span>写真｜個室・半個室</span></div>
+      <div class="ph ph-11"><span>写真｜外観</span></div>
+    </div>
+    <p class="space-text" id="space-text"></p>
+  </div>
+</section>
+
+<section class="rsv">
+  <div class="ph"><span>写真｜背景（提灯・のれん）</span></div>
+  <div class="rsv-in">
+    <p class="en">RESERVATION</p>
+    <h2>ご予約・お問い合わせ</h2>
+    <a data-tel class="tel" href="#"><span data-s="tel"></span></a>
+    <a data-reserve class="btn btn-amber" href="#" target="_blank" rel="noopener">ネット予約（24時間受付）→</a>
+  </div>
+</section>
+
+<section class="sec alt" id="access">
+  <div class="wrap">
+    <div class="sec-hd"><div><p class="en">ACCESS</p><h2>店舗情報</h2></div></div>
+    <div class="rsv-banner-slot"></div>
+    <div class="info-wrap">
+      <dl class="info reveal" id="info"></dl>
+      <div class="ph ph-11" style="border:0"><span>Googleマップ埋め込み</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="sister">
+  <div class="wrap">
+    <div class="sec-hd"><div><p class="en">OUR STORES</p><h2>系列店舗</h2></div><p class="desc">かしわは都内に4店舗。お近くの「かしわ」にもぜひ。</p></div>
+    <div class="stores" id="sisters"></div>
+    <a href="index.html" class="to-group">株式会社かしわ 公式サイト <span>→</span></a>
+  </div>
+</section>
+
+<footer class="ft">
+  <div class="wrap">
+    <a href="#top" class="logo">かしわ<small data-s="en"></small></a>
+    <nav><a href="#course">ご宴会</a><a href="#menu">お品書き</a><a href="#space">店内</a><a href="#access">店舗情報</a><a data-insta href="#" target="_blank" rel="noopener">Instagram</a></nav>
+    <p>© <span data-s="name"></span></p>
+  </div>
+</footer>
+
+<div class="sticky-rsv"><a data-tel href="#">電話する</a><a data-reserve href="#" target="_blank" rel="noopener">ネット予約はこちら</a></div>
+<div class="mock-bar"><span class="mb-label">パターンC</span><a href="index.html">会社HP</a><span id="mock-switch" style="display:contents"></span></div>
+
+<script src="../assets/data.js"></script>
+<script src="../assets/common.js"></script>
+<script>Kashiwa.initStore()</script>
+</body>
+</html>
